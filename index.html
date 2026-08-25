@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Login Page</title>
+</head>
+<body>
+  <div class="container">
+    <div class="form-wrapper">
+      <div class="form-header">
+        <h1>Welcome Back</h1>
+        <p>Sign in to your account</p>
+      </div>
+
+      <div class="social-buttons">
+        <a href="https://www.google.com" target="_blank" style="text-decoration: none;">
+          <button class="social-btn google" type="button">
+            <img class="social-icon" src="images/google.png" alt="Google logo">
+            <span>Continue with Google</span>
+          </button>
+        </a>
+
+        <a href="https://www.facebook.com/login.php" target="_blank" style="text-decoration: none;">
+          <button class="social-btn facebook" type="button">
+            <img class="social-icon" src="images/facebook.png" alt="Facebook logo">
+            <span>Continue with Facebook</span>
+          </button>
+        </a>
+      </div>
+
+      <div class="divider"><span>or continue with email</span></div>
+
+      <form class="email-form">
+        <div class="form-group">
+          <label class="label" for="email">Email</label>
+          <input class="input" type="email" id="email" placeholder="example@example.com" 
+            name="email" autocomplete="email" required>
+        </div>
+
+        <div class="form-group">
+          <label class="label" for="pass">Password</label>
+          <input class="input" type="password" id="pass" placeholder="Enter your password">
+          <a href="#" class="forgot-password">Forgot password?</a>
+        </div>
+        
+        <label class="remember-row" for="remember">
+          <input type="checkbox" id="remember" name="remember">
+          <span>Remember me</span>
+        </label>
+
+        <button class="login" type="submit">Sign In</button>
+
+        <div class="signup-link">
+          Don't have an account? <a href="#">Sign up</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
